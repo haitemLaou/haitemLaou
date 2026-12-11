@@ -53,10 +53,30 @@ const haitem = {
 
 <div align="center">
   <p><b>Languages</b></p>
-  <img src="https://skillicons.dev/icons?i=c,py,java,js,ts,html,css" alt="Programming Languages" />
+  <p>
+    <a href="https://en.cppreference.com/w/c" target="_blank" title="C"><img src="https://skillicons.dev/icons?i=c" width="48" alt="C" /></a>
+    <a href="https://www.python.org/" target="_blank" title="Python"><img src="https://skillicons.dev/icons?i=py" width="48" alt="Python" /></a>
+    <a href="https://www.java.com/" target="_blank" title="Java"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" /></a>
+    <a href="https://www.typescriptlang.org/" target="_blank" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" /></a>
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" /></a>
+  </p>
 
   <p><b>Frameworks, Backend & Tools</b></p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,supabase,git,github,linux,vscode,latex,vercel" alt="Frameworks and Tools" />
+  <p>
+    <a href="https://react.dev/" target="_blank" title="React & React Native"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
+    <a href="https://nextjs.org/" target="_blank" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /></a>
+    <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /></a>
+    <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" /></a>
+    <a href="https://supabase.com/" target="_blank" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" /></a>
+    <a href="https://git-scm.com/" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /></a>
+    <a href="https://github.com/haitemLaou" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
+    <a href="https://ubuntu.com/" target="_blank" title="Linux / WSL 2"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /></a>
+    <a href="https://code.visualstudio.com/" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code" /></a>
+    <a href="https://www.latex-project.org/" target="_blank" title="LaTeX"><img src="https://skillicons.dev/icons?i=latex" width="48" alt="LaTeX" /></a>
+    <a href="https://vercel.com/" target="_blank" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel" /></a>
+  </p>
 </div>
 
 ---
