@@ -17,20 +17,9 @@
 
 ### 👨‍💻 About Me
 
-```typescript
-const haitem = {
-  education: "1CS (Cycle Supérieur) @ ESI Algiers — Future AI (SID) Track",
-  communities: ["GDG Algiers (Dev Dept)", "CTF & Hackathon Competitor"],
-  interests: [
-    "Frontend Web & Mobile Development",
-    "Artificial Intelligence & Machine Learning",
-    "Algorithms, Data Structures & Low-Level Systems",
-    "Cybersecurity CTFs"
-  ],
-  currentlyBuilding: "FileJoin (Browser PDF Studio) & Trilingual Next.js Portfolio",
-  environment: ["Windows 11 + WSL 2 (Ubuntu)", "VS Code", "Git", "LaTeX"]
-};
-```
+<div align="center">
+  <img src="./assets/about.svg" width="92%" alt="About Haitem — TypeScript Profile Card" />
+</div>
 
 ---
 
