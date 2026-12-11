@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 364" width="860" height="364">
+  <defs>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#1E3A8A" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.7" />
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="856" height="360" rx="14" />
+    </clipPath>
+    <style>
+      .ui { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; }
+      .code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13.5px; white-space: pre; }
+      .ln { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; fill: #475569; text-anchor: end; }
+      .kw { fill: #C084FC; font-weight: 600; }
+      .var { fill: #38BDF8; font-weight: 600; }
+      .key { fill: #7DD3FC; }
+      .str { fill: #86EFAC; }
+      .pun { fill: #94A3B8; }
+      .cursor { fill: #38BDF8; animation: blink 1.1s steps(2, start) infinite; }
+      @keyframes blink { to { visibility: hidden; } }
+    </style>
+  </defs>
+
+  
+  <g clip-path="url(#cardClip)">
+    
+    <rect x="2" y="2" width="856" height="360" fill="#0D1117" />
+
+    
+    <rect x="2" y="2" width="856" height="38" fill="#161B22" />
+    <line x1="2" y1="40" x2="858" y2="40" stroke="#1E293B" stroke-width="1" />
+
+    
+    <circle cx="24" cy="21" r="6" fill="#FF5F56" />
+    <circle cx="44" cy="21" r="6" fill="#FFBD2E" />
+    <circle cx="64" cy="21" r="6" fill="#27C93F" />
+
+    
+    <path d="M92,40 L92,14 Q92,8 98,8 L206,8 Q212,8 212,14 L212,40 Z" fill="#0D1117" />
+    <rect x="92" y="8" width="120" height="2.5" rx="1" fill="#38BDF8" />
+    <text x="116" y="28" class="ui" fill="#38BDF8" font-weight="700">TS</text>
+    <text x="138" y="28" class="ui" fill="#E2E8F0" font-weight="500">haitem.ts</text>
+
+    
+    <text x="838" y="25" class="ui" fill="#64748B" text-anchor="end">README · Profile</text>
+
+    
+    <text x="42" y="68" class="ln">1</text>
+    <text x="42" y="90" class="ln">2</text>
+    <text x="42" y="112" class="ln">3</text>
+    <text x="42" y="134" class="ln">4</text>
+    <text x="42" y="156" class="ln">5</text>
+    <text x="42" y="178" class="ln">6</text>
+    <text x="42" y="200" class="ln">7</text>
+    <text x="42" y="222" class="ln">8</text>
+    <text x="42" y="244" class="ln">9</text>
+    <text x="42" y="266" class="ln">10</text>
+    <text x="42" y="288" class="ln">11</text>
+    <text x="42" y="310" class="ln">12</text>
+
+    
+    <rect x="52" y="295" width="804" height="21" fill="#1E293B" fill-opacity="0.35" />
+
+    
+    <text x="60" y="68" class="code"><tspan class="kw">const</tspan><tspan class="pun"> </tspan><tspan class="var">haitem</tspan><tspan class="pun"> = {</tspan></text>
+
+    <text x="60" y="90" class="code"><tspan class="key">  education</tspan><tspan class="pun">: </tspan><tspan class="str">"1CS (Cycle Supérieur) @ ESI Algiers — Future AI (SID) Track"</tspan><tspan class="pun">,</tspan></text>
+
+    <text x="60" y="112" class="code"><tspan class="key">  communities</tspan><tspan class="pun">: [</tspan><tspan class="str">"GDG Algiers (Dev Dept)"</tspan><tspan class="pun">, </tspan><tspan class="str">"CTF &amp; Hackathon Competitor"</tspan><tspan class="pun">],</tspan></text>
+
+    <text x="60" y="134" class="code"><tspan class="key">  interests</tspan><tspan class="pun">: [</tspan></text>
+    <text x="60" y="156" class="code"><tspan class="str">    "Frontend Web &amp; Mobile Development"</tspan><tspan class="pun">,</tspan></text>
+    <text x="60" y="178" class="code"><tspan class="str">    "Artificial Intelligence &amp; Machine Learning"</tspan><tspan class="pun">,</tspan></text>
+    <text x="60" y="200" class="code"><tspan class="str">    "Algorithms, Data Structures &amp; Low-Level Systems"</tspan><tspan class="pun">,</tspan></text>
+    <text x="60" y="222" class="code"><tspan class="str">    "Cybersecurity CTFs"</tspan></text>
+    <text x="60" y="244" class="code"><tspan class="pun">  ],</tspan></text>
+
+    <text x="60" y="266" class="code"><tspan class="key">  currentlyBuilding</tspan><tspan class="pun">: </tspan><tspan class="str">"FileJoin (Browser PDF Studio) &amp; Trilingual Next.js Portfolio"</tspan><tspan class="pun">,</tspan></text>
+
+    <text x="60" y="288" class="code"><tspan class="key">  environment</tspan><tspan class="pun">: [</tspan><tspan class="str">"Windows 11 + WSL 2 (Ubuntu)"</tspan><tspan class="pun">, </tspan><tspan class="str">"VS Code"</tspan><tspan class="pun">, </tspan><tspan class="str">"Git"</tspan><tspan class="pun">, </tspan><tspan class="str">"LaTeX"</tspan><tspan class="pun">]</tspan></text>
+
+    <text x="60" y="310" class="code"><tspan class="pun">};</tspan></text>
+    <rect x="80" y="297" width="8" height="16" rx="1" class="cursor" />
+
+    
+    <rect x="2" y="332" width="856" height="30" fill="#1E3A8A" />
+    <text x="20" y="351" class="ui" fill="#E0F2FE" font-weight="600">⎇ main</text>
+    <text x="86" y="351" class="ui" fill="#BAE6FD">✓ 0 errors</text>
+    <text x="840" y="351" class="ui" fill="#E0F2FE" text-anchor="end">Ln 12, Col 3   ·   UTF-8   ·   TypeScript</text>
+  </g>
+
+  
+  <rect x="2" y="2" width="856" height="360" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="2" />
+</svg>
