@@ -1,12 +1,12 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210§ion=header&text=Haitem%20Laouaoudja&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20Engineering%20Student%20@%20ESI%20Algiers%20%7C%20Full-Stack%20%26%20AI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Haitem Laouaoudja Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210§ion=header&text=Haitem%20Laouaoudja&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CS%20Engineering%20Student%20@%20ESI%20Algiers%20%7C%20Frontend%2C%20Mobile%20%26%20AI&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Haitem Laouaoudja Banner" />
 </div>
 
 <!-- Dynamic Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/haitemLaou">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=680&lines=Building+Full-Stack+Web+%26+Mobile+Applications;Exploring+AI%2C+Algorithms+%26+Systems+Engineering;Competitive+Programming+%7C+CTFs+%7C+GDG+Algiers" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=680&lines=Building+Modern+Web+%26+Mobile+Interfaces;Exploring+AI%2C+Algorithms+%26+Systems+Engineering;Competitive+Programming+%7C+CTFs+%7C+GDG+Algiers" alt="Typing SVG" />
   </a>
 </div>
 
@@ -37,7 +37,7 @@ const haitem = {
   education: "1CS (Cycle Supérieur) @ ESI Algiers — Future AI (SID) Track",
   communities: ["GDG Algiers (Dev Dept)", "CTF & Hackathon Competitor"],
   interests: [
-    "Full-Stack Web & Mobile Development",
+    "Frontend Web & Mobile Development",
     "Artificial Intelligence & Machine Learning",
     "Algorithms, Data Structures & Low-Level Systems",
     "Cybersecurity CTFs"
@@ -63,12 +63,11 @@ const haitem = {
     <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" /></a>
   </p>
 
-  <p><b>Frameworks, Backend & Tools</b></p>
+  <p><b>Frameworks & Tools</b></p>
   <p>
     <a href="https://react.dev/" target="_blank" title="React & React Native"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
     <a href="https://nextjs.org/" target="_blank" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /></a>
     <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /></a>
-    
     <a href="https://git-scm.com/" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /></a>
     <a href="https://github.com/haitemLaou" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
     <a href="https://ubuntu.com/" target="_blank" title="Linux / WSL 2"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /></a>
@@ -85,7 +84,7 @@ const haitem = {
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **📄 FileJoin** | Adobe Acrobat-inspired browser workspace to merge PDFs, images, spreadsheets, DOCX & text files, reorganize pages, and edit PDF text live (100% client-side). | `HTML5` `CSS3` `JS` `pdf-lib` `PDF.js` | [Repo](https://github.com/haitemLaou/FileJoin) · [Live](https://file-join.vercel.app) |
-| **🌱 SAHLA Farm** | Multidisciplinary IoT smart-agriculture web & mobile platform with real-time WebSocket sync and trilingual (`AR` / `FR` / `EN`) support. | `React` `React Native` `Node.js` `Supabase` | [GitHub](https://github.com/haitemLaou) |
+| **🌱 SAHLA Farm** | IoT smart-agriculture web & mobile frontend interfaces with real-time WebSocket updates and trilingual (`AR` / `FR` / `EN`) support. | `React` `React Native` `Expo` `WebSockets` | [GitHub](https://github.com/haitemLaou) |
 | **🌐 Trilingual Portfolio** | Responsive personal developer portfolio showcasing projects and academic work in English, French, and Arabic. | `Next.js` `TypeScript` `Tailwind CSS` | [GitHub](https://github.com/haitemLaou) |
 | **⚙️ Low-Level CS & Systems** | Hybrid TOF/LnOF file structure for social graphs in C, rotation-optimized BSTs (10k+ words), and 8086 Assembly applications. | `C` `8086 Assembly` `Algorithms` | [GitHub](https://github.com/haitemLaou) |
 
