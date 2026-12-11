@@ -68,8 +68,7 @@ const haitem = {
     <a href="https://react.dev/" target="_blank" title="React & React Native"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
     <a href="https://nextjs.org/" target="_blank" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" /></a>
     <a href="https://tailwindcss.com/" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /></a>
-    <a href="https://nodejs.org/" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" /></a>
-    <a href="https://supabase.com/" target="_blank" title="Supabase"><img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" /></a>
+    
     <a href="https://git-scm.com/" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /></a>
     <a href="https://github.com/haitemLaou" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" /></a>
     <a href="https://ubuntu.com/" target="_blank" title="Linux / WSL 2"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /></a>
