@@ -20,7 +20,16 @@
 <div align="center">
   <img src="./assets/about.svg" width="92%" alt="About Haitem — TypeScript Profile Card" />
 </div>
+---
+### 👨‍💻 About Me
 
+| | |
+| :--- | :--- |
+| 🎓 **Education** | **1CS (Cycle Supérieur)** @ ESI Algiers — Future **AI (SID)** Track |
+| 🤝 **Communities** | **GDG Algiers** (Dev Dept) · **CTF & Hackathon** Competitor |
+| 🚀 **Building** | [**FileJoin**](https://file-join.vercel.app) (Browser PDF Studio) & Trilingual Next.js Portfolio |
+| 🎯 **Interests** | Frontend Web & Mobile · AI / Machine Learning · Algorithms & Low-Level Systems · Cybersecurity CTFs |
+| 💻 **Environment** | `Windows 11` · `WSL 2 (Ubuntu)` · `VS Code` · `Git` · `LaTeX` |
 ---
 
 ### 🧰 Tech Stack & Tools
